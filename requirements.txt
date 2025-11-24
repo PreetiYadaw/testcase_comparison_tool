@@ -1,0 +1,6 @@
+openai
+pymupdf2
+requests
+fastapi
+uvicorn
+python-multipart
